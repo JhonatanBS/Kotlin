@@ -80,14 +80,13 @@
       <td><a href="https://developer.android.com/compose" target="_blank">JETPACK COMPOSE</a></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/JhonatanBS/ShoppingCart" target="_blank">ShoppingCart</a></td>
-      <td>Lists supermarket products, prices, and units.</td>
+      <td><a href="https://github.com/JhonatanBS/DriveCost" target="_blank">Drive Cost</a></td>
+      <td>DriveCost is an Android app that helps users estimate travel expenses by calculating fuel costs, toll fees, and expenses per passenger.</td>
       <td>PRIVATE</td>
       <td><a href="https://developer.android.com/compose" target="_blank">JETPACK COMPOSE</a></td>
     </tr>
   </tbody>
 </table>
-
 
 <hr>
 
