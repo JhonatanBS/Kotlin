@@ -85,6 +85,12 @@
       <td>PRIVATE</td>
       <td><a href="https://developer.android.com/compose" target="_blank">JETPACK COMPOSE</a></td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/JhonatanBS/Wrenchly" target="_blank">Wrenchly</a></td>
+      <td>Wrenchly is a native Android app designed to simplify vehicle management, maintenance tracking, and information organization.</td>
+      <td>PRIVATE</td>
+      <td><a href="https://developer.android.com/compose" target="_blank">JETPACK COMPOSE</a></td>
+    </tr>
   </tbody>
 </table>
 
